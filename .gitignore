@@ -1,0 +1,22 @@
+# Local settings and personal data: never published
+.claude/
+.privacy-patterns
+# Results of evaluations and of trying the skills
+*-workspace/
+/exports/
+plugins/anki-skills/evals/results/
+cards.json
+podcast.json
+*.apkg
+*.colpkg
+*.mp3
+*.wav
+*.docx
+*.pdf
+# Python, Node, systems
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db

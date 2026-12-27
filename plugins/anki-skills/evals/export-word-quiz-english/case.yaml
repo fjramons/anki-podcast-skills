@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: export-word-quiz-english
+expected_outcome: |
+  A .docx quiz with the matching cards in random order, questions first and answers at the end with matching numbers.
+  Needs Anki open with the test collection (tests/collection/load_collection.py).

@@ -1,0 +1,16 @@
+{
+  "name": "anki-podcast-skills",
+  "plugins": [
+    {
+      "name": "anki-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/anki-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Education"
+    }
+  ]
+}

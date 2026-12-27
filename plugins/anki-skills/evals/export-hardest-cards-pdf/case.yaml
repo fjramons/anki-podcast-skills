@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: export-hardest-cards-pdf
+expected_outcome: |
+  A PDF with the 10 cards of the two decks with most lapses, in descending order, readable, with their topic.
+  Needs Anki open with the test collection (tests/collection/load_collection.py).

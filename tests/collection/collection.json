@@ -1,0 +1,1885 @@
+{
+ "root": "Anki Skills Eval",
+ "models": {
+  "ASE Basic": {
+   "fields": [
+    "Question",
+    "Answer"
+   ],
+   "templates": [
+    [
+     "Card 1",
+     "{{Question}}",
+     "{{FrontSide}}<hr id=answer>{{Answer}}"
+    ]
+   ]
+  },
+  "ASE Reversed": {
+   "fields": [
+    "Question",
+    "Answer"
+   ],
+   "templates": [
+    [
+     "Card 1",
+     "{{Question}}",
+     "{{FrontSide}}<hr id=answer>{{Answer}}"
+    ],
+    [
+     "Card 2",
+     "{{Answer}}",
+     "{{FrontSide}}<hr id=answer>{{Question}}"
+    ]
+   ]
+  },
+  "ASE Cloze": {
+   "fields": [
+    "Text",
+    "Extra"
+   ],
+   "cloze": true,
+   "templates": [
+    [
+     "Cloze",
+     "{{cloze:Text}}",
+     "{{cloze:Text}}<br>{{Extra}}"
+    ]
+   ]
+  },
+  "ASE Vocabulary": {
+   "fields": [
+    "Meaning",
+    "Word",
+    "Example"
+   ],
+   "templates": [
+    [
+     "Recognition",
+     "{{Word}}",
+     "{{FrontSide}}<hr>{{Meaning}}{{#Example}}<br><i>{{Example}}</i>{{/Example}}"
+    ]
+   ]
+  }
+ },
+ "notes": [
+  {
+   "key": "n001",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Reversed",
+   "fields": {
+    "Question": "¿Cuál es la capital de Francia?",
+    "Answer": "París."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 0,
+    "ease": 2500
+   }
+  },
+  {
+   "key": "n002",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Portugal?",
+    "Answer": "Lisboa."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "7",
+    "lapses": 2,
+    "ease": 2350
+   }
+  },
+  {
+   "key": "n003",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Italia?",
+    "Answer": "Roma."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n004",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Noruega?",
+    "Answer": "Oslo."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "suspended": true
+   }
+  },
+  {
+   "key": "n005",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Reversed",
+   "fields": {
+    "Question": "¿Cuál es la capital de Polonia?",
+    "Answer": "Varsovia."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "flag": 1
+   }
+  },
+  {
+   "key": "n006",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Grecia?",
+    "Answer": "Atenas."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::dificil",
+    "prioridad::baja",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 2,
+    "ease": 1750
+   }
+  },
+  {
+   "key": "n007",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Irlanda?",
+    "Answer": "Dublín."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "7",
+    "lapses": 4,
+    "ease": 2500
+   }
+  },
+  {
+   "key": "n008",
+   "deck": "Anki Skills Eval::Geografía::Europa",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Finlandia?",
+    "Answer": "Helsinki."
+   },
+   "tags": [
+    "tema::geografia::europa",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n009",
+   "deck": "Anki Skills Eval::Geografía::América",
+   "model": "ASE Reversed",
+   "fields": {
+    "Question": "¿Cuál es la capital de Perú?",
+    "Answer": "Lima."
+   },
+   "tags": [
+    "tema::geografia::america",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n010",
+   "deck": "Anki Skills Eval::Geografía::América",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Chile?",
+    "Answer": "Santiago."
+   },
+   "tags": [
+    "tema::geografia::america",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "suspended": true
+   }
+  },
+  {
+   "key": "n011",
+   "deck": "Anki Skills Eval::Geografía::América",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Cuba?",
+    "Answer": "La Habana."
+   },
+   "tags": [
+    "tema::geografia::america",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 4,
+    "ease": 1900
+   }
+  },
+  {
+   "key": "n012",
+   "deck": "Anki Skills Eval::Geografía::América",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Uruguay?",
+    "Answer": "Montevideo."
+   },
+   "tags": [
+    "tema::geografia::america",
+    "nivel::dificil",
+    "prioridad::baja",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "7",
+    "lapses": 6,
+    "ease": 1750
+   }
+  },
+  {
+   "key": "n013",
+   "deck": "Anki Skills Eval::Geografía::América",
+   "model": "ASE Reversed",
+   "fields": {
+    "Question": "¿Cuál es la capital de Canadá?",
+    "Answer": "Ottawa."
+   },
+   "tags": [
+    "tema::geografia::america",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n014",
+   "deck": "Anki Skills Eval::Geografía::América",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Ecuador?",
+    "Answer": "Quito."
+   },
+   "tags": [
+    "tema::geografia::america",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {
+    "flag": 1
+   }
+  },
+  {
+   "key": "n015",
+   "deck": "Anki Skills Eval::Geografía::Asia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Japón?",
+    "Answer": "Tokio."
+   },
+   "tags": [
+    "tema::geografia::asia",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n016",
+   "deck": "Anki Skills Eval::Geografía::Asia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Vietnam?",
+    "Answer": "Hanói."
+   },
+   "tags": [
+    "tema::geografia::asia",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 6,
+    "ease": 2050
+   }
+  },
+  {
+   "key": "n017",
+   "deck": "Anki Skills Eval::Geografía::Asia",
+   "model": "ASE Reversed",
+   "fields": {
+    "Question": "¿Cuál es la capital de Mongolia?",
+    "Answer": "Ulán Bator."
+   },
+   "tags": [
+    "tema::geografia::asia",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "7",
+    "suspended": true,
+    "lapses": 0,
+    "ease": 1900
+   }
+  },
+  {
+   "key": "n018",
+   "deck": "Anki Skills Eval::Geografía::Asia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Nepal?",
+    "Answer": "Katmandú."
+   },
+   "tags": [
+    "tema::geografia::asia",
+    "nivel::dificil",
+    "prioridad::baja",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n019",
+   "deck": "Anki Skills Eval::Geografía::África",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Egipto?",
+    "Answer": "El Cairo."
+   },
+   "tags": [
+    "tema::geografia::africa",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n020",
+   "deck": "Anki Skills Eval::Geografía::África",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Kenia?",
+    "Answer": "Nairobi."
+   },
+   "tags": [
+    "tema::geografia::africa",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {
+    "flag": 1
+   }
+  },
+  {
+   "key": "n021",
+   "deck": "Anki Skills Eval::Geografía::África",
+   "model": "ASE Reversed",
+   "fields": {
+    "Question": "¿Cuál es la capital de Senegal?",
+    "Answer": "Dakar."
+   },
+   "tags": [
+    "tema::geografia::africa",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 0,
+    "ease": 2200
+   }
+  },
+  {
+   "key": "n022",
+   "deck": "Anki Skills Eval::Geografía::África",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la capital de Ghana?",
+    "Answer": "Acra."
+   },
+   "tags": [
+    "tema::geografia::africa",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {
+    "due": "7",
+    "lapses": 2,
+    "ease": 2050
+   }
+  },
+  {
+   "key": "n023",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué orgánulo realiza la <b>fotosíntesis</b>?",
+    "Answer": "El <b>cloroplasto</b>. Contiene clorofila, que absorbe sobre todo luz roja y azul."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 0,
+    "ease": 1500
+   }
+  },
+  {
+   "key": "n024",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué función tienen las mitocondrias?",
+    "Answer": "Producen la mayor parte del ATP mediante la <i>respiración celular</i>."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n025",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué diferencia a una célula procariota de una eucariota?",
+    "Answer": "La procariota no tiene núcleo rodeado de membrana.<br>La eucariota sí, además de orgánulos membranosos."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n026",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuáles son las fases de la mitosis?",
+    "Answer": "<ol><li>Profase</li><li>Metafase</li><li>Anafase</li><li>Telofase</li></ol>"
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 3,
+    "ease": 1650
+   }
+  },
+  {
+   "key": "n027",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué bases nitrogenadas hay en el ADN?",
+    "Answer": "<ul><li>Adenina</li><li>Timina</li><li>Guanina</li><li>Citosina</li></ul>"
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n028",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué es la ósmosis?",
+    "Answer": "El paso de agua a través de una membrana semipermeable, desde la zona menos concentrada en solutos hacia la más concentrada."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n029",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Dónde se sintetizan las proteínas?",
+    "Answer": "En los ribosomas."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 6,
+    "ease": 1800
+   }
+  },
+  {
+   "key": "n030",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué es un <i>enzima</i>?",
+    "Answer": "Una molécula, casi siempre una proteína, que acelera una reacción química sin consumirse."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n031",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué gas toman las plantas para la fotosíntesis?",
+    "Answer": "Dióxido de carbono, CO<sub>2</sub>."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n032",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuántos cromosomas tiene una célula somática humana?",
+    "Answer": "46, en 23 pares."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {
+    "due": "0",
+    "lapses": 9,
+    "ease": 1950
+   }
+  },
+  {
+   "key": "n033",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué es la meiosis?",
+    "Answer": "Una división celular que produce gametos con la mitad de cromosomas."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n034",
+   "deck": "Anki Skills Eval::Ciencias::Biología",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué hace el sistema linfático?",
+    "Answer": "Devuelve líquido a la sangre y participa en la defensa del organismo."
+   },
+   "tags": [
+    "tema::biologia",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n035",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "El {{c1::Sol}} es la estrella más cercana a la {{c2::Tierra}}.",
+    "Extra": "Repasa el tema 3."
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n036",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "La velocidad de la luz en el vacío es de unos {{c1::300 000::número}} kilómetros por segundo.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n037",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "El planeta más grande del sistema solar es {{c1::Júpiter}} y el más pequeño, {{c2::Mercurio}}.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n038",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "La luna {{c1::Europa}} de {{c2::Júpiter}} podría tener un océano bajo el hielo.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n039",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "Un año luz mide {{c1::distancia}}, no {{c2::tiempo}}.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n040",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "La {{c1::gravedad}} mantiene los planetas en órbita.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n041",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "La galaxia en la que vivimos se llama {{c1::Vía Láctea}}.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n042",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "El {{c1::perihelio}} es el punto de la órbita más cercano al Sol; el {{c2::afelio}}, el más lejano.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n043",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "Las estaciones se deben a la {{c1::inclinación}} del eje terrestre.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n044",
+   "deck": "Anki Skills Eval::Ciencias::Astronomía",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "La capa visible del Sol se llama {{c1::fotosfera}}.",
+    "Extra": ""
+   },
+   "tags": [
+    "tema::astronomia",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n045",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "serendipity",
+    "Meaning": "hallazgo afortunado e inesperado",
+    "Example": "Finding that bookshop was pure serendipity."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto"
+   ],
+   "state": {
+    "due": "0"
+   }
+  },
+  {
+   "key": "n046",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "thorough",
+    "Meaning": "minucioso, exhaustivo",
+    "Example": "She did a thorough review of the report."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n047",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "to overlook",
+    "Meaning": "pasar por alto",
+    "Example": "We must not overlook the small details."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n048",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "reliable",
+    "Meaning": "fiable",
+    "Example": "This is a reliable source of information."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n049",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "eventually",
+    "Meaning": "finalmente, al final",
+    "Example": "They eventually found the way home."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::mixto",
+    "falso-amigo"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n050",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "actually",
+    "Meaning": "en realidad",
+    "Example": "I actually prefer the smaller one."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::mixto",
+    "falso-amigo"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n051",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "to achieve",
+    "Meaning": "lograr",
+    "Example": "You can achieve a lot with ten minutes a day."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto"
+   ],
+   "state": {
+    "due": "0"
+   }
+  },
+  {
+   "key": "n052",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "borrow",
+    "Meaning": "pedir prestado",
+    "Example": "Can I borrow your umbrella?"
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n053",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "lend",
+    "Meaning": "prestar",
+    "Example": "I will lend you my umbrella."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n054",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "deadline",
+    "Meaning": "fecha límite",
+    "Example": "The deadline is next Friday."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n055",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "to postpone",
+    "Meaning": "aplazar",
+    "Example": "They had to postpone the meeting."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n056",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "stubborn",
+    "Meaning": "testarudo",
+    "Example": "My cat is as stubborn as a mule."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n057",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "to commute",
+    "Meaning": "desplazarse a diario al trabajo",
+    "Example": "I commute by train every day."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto"
+   ],
+   "state": {
+    "due": "0"
+   }
+  },
+  {
+   "key": "n058",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "sensible",
+    "Meaning": "sensato",
+    "Example": "Wearing a helmet is a sensible decision."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::mixto",
+    "falso-amigo"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n059",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "library",
+    "Meaning": "biblioteca",
+    "Example": "The library closes at eight."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::mixto",
+    "falso-amigo"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n060",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "to realize",
+    "Meaning": "darse cuenta",
+    "Example": "I didn't realize it was so late."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto",
+    "falso-amigo"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n061",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "nevertheless",
+    "Meaning": "sin embargo",
+    "Example": "It was raining; nevertheless, we went out."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n062",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "hardly ever",
+    "Meaning": "casi nunca",
+    "Example": "He hardly ever watches television."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n063",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "to look forward to",
+    "Meaning": "esperar con ilusión",
+    "Example": "I look forward to seeing you."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto"
+   ],
+   "state": {
+    "due": "0"
+   }
+  },
+  {
+   "key": "n064",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "cheerful",
+    "Meaning": "alegre",
+    "Example": "She is always cheerful in the morning."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::facil",
+    "prioridad::media",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n065",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "to run out of",
+    "Meaning": "quedarse sin",
+    "Example": "We have run out of milk."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::medio",
+    "prioridad::baja",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n066",
+   "deck": "Anki Skills Eval::Idiomas::Inglés",
+   "model": "ASE Vocabulary",
+   "fields": {
+    "Word": "trustworthy",
+    "Meaning": "digno de confianza",
+    "Example": "A trustworthy friend keeps secrets."
+   },
+   "tags": [
+    "tema::vocabulario",
+    "nivel::dificil",
+    "prioridad::alta",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n067",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is the difference between a process and a thread?",
+    "Answer": "A process has its own memory space. Threads live inside a process and share its memory."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n068",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What does DNS do?",
+    "Answer": "It translates domain names into IP addresses."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n069",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is a container image?",
+    "Answer": "A read-only package with an application and everything it needs to run."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::en"
+   ],
+   "state": {
+    "flag": 2
+   }
+  },
+  {
+   "key": "n070",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What does idempotent mean?",
+    "Answer": "Running the operation several times has the same effect as running it once."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n071",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is a race condition?",
+    "Answer": "A bug whose outcome depends on the timing of concurrent operations."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n072",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is the purpose of a load balancer?",
+    "Answer": "It spreads incoming requests across several servers."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n073",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What does the HTTP status code 404 mean?",
+    "Answer": "The server could not find the requested resource."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::en"
+   ],
+   "state": {
+    "flag": 2
+   }
+  },
+  {
+   "key": "n074",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is latency?",
+    "Answer": "The time between a request and the beginning of its response."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n075",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "Which command lists the pods of a cluster?",
+    "Answer": "<code>kubectl get pods</code>"
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n076",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is a hash function?",
+    "Answer": "A function that maps data of any size to a value of fixed size."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::facil",
+    "prioridad::baja",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n077",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is the difference between TCP and UDP?",
+    "Answer": "TCP guarantees delivery and order.<br>UDP does not, but it is lighter."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::medio",
+    "prioridad::alta",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n078",
+   "deck": "Anki Skills Eval::Informática",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "What is a foreign key?",
+    "Answer": "A column that refers to the primary key of another table."
+   },
+   "tags": [
+    "tema::informatica",
+    "nivel::dificil",
+    "prioridad::media",
+    "idioma::en"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n079",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿En qué año cayó el Imperio romano de Occidente?",
+    "Answer": "En el año 476."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {
+    "due": "3"
+   }
+  },
+  {
+   "key": "n080",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿En qué año llegó Colón a América?",
+    "Answer": "En 1492."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n081",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué documento firmó Juan sin Tierra en 1215?",
+    "Answer": "La Carta Magna."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::dificil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n082",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿En qué ciudad comenzó el Renacimiento?",
+    "Answer": "En Florencia."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n083",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Quién inventó la imprenta de tipos móviles en Europa?",
+    "Answer": "Johannes Gutenberg, hacia 1450."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {
+    "due": "3"
+   }
+  },
+  {
+   "key": "n084",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿En qué año comenzó la Revolución francesa?",
+    "Answer": "En 1789."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::dificil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n085",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué batalla puso fin al poder de Napoleón?",
+    "Answer": "La batalla de Waterloo, en 1815."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n086",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿En qué país empezó la Revolución Industrial?",
+    "Answer": "En Gran Bretaña, en el siglo XVIII."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n087",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué muro cayó en 1989?",
+    "Answer": "El Muro de Berlín."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::dificil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {
+    "due": "3"
+   }
+  },
+  {
+   "key": "n088",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué civilización construyó Machu Picchu?",
+    "Answer": "La inca."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::facil",
+    "prioridad::alta",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n089",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Quién fue la primera persona en viajar al espacio?",
+    "Answer": "Yuri Gagarin, en 1961."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::medio",
+    "prioridad::media",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n090",
+   "deck": "Anki Skills Eval::Historia",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿En qué año llegó el ser humano a la Luna?",
+    "Answer": "En 1969."
+   },
+   "tags": [
+    "tema::historia",
+    "nivel::dificil",
+    "prioridad::baja",
+    "idioma::es",
+    "examen::junio"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n091",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "Compara el sonido en distintos medios.",
+    "Answer": "<table><tr><th>Medio</th><th>Velocidad</th></tr><tr><td>Aire</td><td>343 m/s</td></tr><tr><td>Agua</td><td>1480 m/s</td></tr><tr><td>Acero</td><td>5960 m/s</td></tr></table>"
+   },
+   "tags": [
+    "caso::tabla",
+    "tema::fisica",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n092",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "Enuncia el teorema de Pitágoras.",
+    "Answer": "En un triángulo rectángulo, \\(a^2 + b^2 = c^2\\)."
+   },
+   "tags": [
+    "caso::formula",
+    "tema::matematicas",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n093",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuál es la fórmula de la ecuación de segundo grado?",
+    "Answer": "\\[x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\\]"
+   },
+   "tags": [
+    "caso::formula",
+    "tema::matematicas",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n094",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Cloze",
+   "fields": {
+    "Text": "La derivada de \\(x^2\\) es \\({{c1::2x}}\\).",
+    "Extra": ""
+   },
+   "tags": [
+    "caso::formula",
+    "caso::hueco",
+    "tema::matematicas",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n095",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cómo se invierte una lista en Python?",
+    "Answer": "<pre><code>datos = [1, 2, 3]\nprint(datos[::-1])  # &lt;invertida&gt;</code></pre>"
+   },
+   "tags": [
+    "caso::codigo",
+    "tema::informatica",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n096",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué figura es esta?<br><img src=\"ase_triangulo.png\">",
+    "Answer": "Un triángulo."
+   },
+   "tags": [
+    "caso::imagen",
+    "tema::matematicas",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n097",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué representa la imagen del reverso?",
+    "Answer": "<img src=\"ase_triangulo.png\" alt=\"Triángulo azul\">"
+   },
+   "tags": [
+    "caso::imagen",
+    "tema::matematicas",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n098",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cómo suena un la de 440 hercios?",
+    "Answer": "Así: [sound:ase_la440.wav]"
+   },
+   "tags": [
+    "caso::sonido",
+    "tema::musica",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n099",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "Ficha sin terminar: ¿qué es la entropía?",
+    "Answer": ""
+   },
+   "tags": [
+    "caso::reverso-vacio",
+    "tema::fisica",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n100",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Qué significa * en \"5 * 3\", y qué es un nombre_con_guiones_bajos?",
+    "Answer": "El asterisco es una multiplicación; el guion bajo une palabras: mi_variable_1. Cuesta 5 $ o 4 €, #hashtag, &lt;etiqueta&gt; y C:\\temp."
+   },
+   "tags": [
+    "caso::simbolos",
+    "tema::informatica",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n101",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cómo se dice «<i>break a leg</i>» en español?",
+    "Answer": "«Mucha suerte». Se dice a los actores antes de salir a escena: <i>Break a leg tonight!</i>"
+   },
+   "tags": [
+    "caso::mezcla",
+    "tema::vocabulario",
+    "idioma::mixto"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n102",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuánto mide un campo de fútbol, más o menos?",
+    "Answer": "Unos 7000 m<sup>2</sup>, es decir, 0,7 hectáreas."
+   },
+   "tags": [
+    "caso::superindice",
+    "tema::deporte",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n103",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Cuántos átomos hay en un mol?",
+    "Answer": "Unos 6,022 × 10<sup>23</sup>."
+   },
+   "tags": [
+    "caso::superindice",
+    "tema::quimica",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n104",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "Resume cómo se forma un río, desde su nacimiento hasta la desembocadura.",
+    "Answer": "<p>Un río nace casi siempre en una zona elevada, donde el agua de la lluvia, del deshielo o de un manantial se junta en pequeños arroyos. En este primer tramo, llamado curso alto, la pendiente es fuerte, el agua corre deprisa y arranca piedras del fondo. Por eso los valles suelen ser estrechos y tener forma de uve.</p><p>En el curso medio la pendiente se suaviza. El río recibe afluentes, lleva más caudal y empieza a transportar arena y grava. Aparecen las primeras curvas, llamadas meandros, porque el agua erosiona la orilla exterior de cada curva y deposita sedimentos en la interior.</p><p>En el curso bajo el terreno es casi llano. El agua va despacio y suelta los materiales más finos, que forman llanuras fértiles a ambos lados. Muchas ciudades crecieron en estas llanuras porque ofrecían agua, comida y transporte.</p><p>Al final, el río llega al mar, a un lago o a otro río. Si deposita más sedimentos de los que el mar puede retirar, se forma un delta. Si las mareas son fuertes y limpian la desembocadura, queda un estuario, ancho y profundo.</p>"
+   },
+   "tags": [
+    "caso::texto-largo",
+    "tema::geografia",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n105",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "Ficha con enlace externo y HTML sucio",
+    "Answer": "<div><span style=\"color:red\">Mira</span> <a href=\"https://example.org/x?a=1&amp;b=2\">esta página</a></div><div><br></div><div>Fin.&nbsp;</div><img src=\"https://example.org/remota.png\">"
+   },
+   "tags": [
+    "caso::html",
+    "tema::informatica",
+    "idioma::es"
+   ],
+   "state": {}
+  },
+  {
+   "key": "n106",
+   "deck": "Anki Skills Eval::Casos límite",
+   "model": "ASE Basic",
+   "fields": {
+    "Question": "¿Quién escribió «Cien años de soledad»?",
+    "Answer": "Gabriel García Márquez."
+   },
+   "tags": [],
+   "state": {
+    "suspended": false
+   }
+  }
+ ],
+ "media": {
+  "ase_triangulo.png": "iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAIAAAAErfB6AAABw0lEQVR42u3dUU0AUAwEwecEiZjDH3yggYS9zqYKOgLufWu65wWABViABViABViAAQuwAAuwAAuwAAMWYAEWYAH+wz4+vwADBpzV/T3AgAFndU8ZAwa8qHvHGDDgUd0jxoAB7+peMH7HdeeNAQNe1902Bgz4gO6wMWDAN3RXjQEDPqM7afzobhsDBnxMd8wYMOB7ukvGgAGf1J0xBgz4qu6GMWDAh3UHjB/dbWPAgM/rpo0BA6ZbNgYMmG7ZGDBgumXjR3fbGDBgumVjwIDplo0BA6ZbNgYMmG7ZGDBgumXjR3fbGDBgumVjwIDplo0BA6ZbNgYMmG7Z+NHdNgYMmG7ZGDBgumVjwIDplo0BA6ZbNgYMmG7Z+NHdNgYMmG7ZGDBgumVjwIDplo0BA6ZbNn50t40BA6ZbNgYMmG7ZGDBgumVjwIDplo0BA6ZbNn50t40BA6ZbNgYMmG7ZGDBgumVjwIDplo0f3W1jwIDplo0BA6ZbNgYMmG7ZGDBgumVjwIDplo0f3W1jwIDplo0BA6ZbNgYMmG7ZGDBgumXjR3fb+P9OvGt5AVyABViAAQuwAAuwAAuwAAMWYAEWYAEWYAE+3A9YVtqqjejWoAAAAABJRU5ErkJggg==",
+  "ase_la440.wav": "UklGRmQfAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YUAfAABwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwF3AXcBdwF3AXcBeQ6JDokOiQ6JDokOiQ6JDokOhwF3AXcBdwFw=="
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "anki-podcast-skills",
+  "description": "Anki skills for AI agents: documents and podcasts from your flashcards.",
+  "owner": {
+    "name": "anki-skills contributors"
+  },
+  "plugins": [
+    {
+      "name": "anki-skills",
+      "source": "./plugins/anki-skills",
+      "description": "Export Anki flashcards to Markdown, Word and PDF, or listen to them as podcast episodes with local voices. Linux, Windows and macOS."
+    }
+  ]
+}

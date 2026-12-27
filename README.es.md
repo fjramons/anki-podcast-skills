@@ -20,21 +20,27 @@ Todo ocurre en tu ordenador: las voces son locales y las fichas no se envían a 
 | [uv](https://docs.astral.sh/uv/) | `curl -LsSf https://astral.sh/uv/install.sh \| sh` | `winget install astral-sh.uv` | `brew install uv` |
 | Python ≥ 3.10 | Incluido en casi todas las distribuciones | `winget install Python.Python.3.13` | `brew install python` |
 
-Lo demás (Pandoc, Typst, ffmpeg y las voces) se descarga solo la primera vez. Desarrollado y probado en Linux; en Windows y macOS solo lo cubren las pruebas automáticas.
+Lo demás (Pandoc, Typst, ffmpeg y las voces) se descarga solo la primera vez. Desarrollado en Linux con Claude Code y usado también en Windows con Codex; en macOS solo lo cubren las pruebas automáticas.
 
 ## Instalación
 
-**Claude Code**, sustituyendo `<propietario>` por la cuenta de GitHub que aloja este repositorio:
+**Lo más fácil**: pasa este enlace a tu agente y pídele que instale las skills. Así se instalaron en Codex en Windows:
 
 ```text
-/plugin marketplace add <propietario>/anki-podcast-skills
+Instala las skills de https://github.com/fjramons/anki-podcast-skills y comprueba que no falta nada de lo que necesitan.
+```
+
+**Claude Code**, con el plugin:
+
+```text
+/plugin marketplace add fjramons/anki-podcast-skills
 /plugin install anki-skills@anki-podcast-skills
 ```
 
-**Codex**, con el plugin (no probado):
+**Codex**, con el plugin (estas dos órdenes no se han probado):
 
 ```sh
-codex plugin marketplace add <propietario>/anki-podcast-skills
+codex plugin marketplace add fjramons/anki-podcast-skills
 codex plugin add anki-skills@anki-podcast-skills
 ```
 
